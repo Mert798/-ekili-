@@ -1,0 +1,32 @@
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\bin\Debug\net8.0-windows\çekiliş.exe
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\bin\Debug\net8.0-windows\çekiliş.deps.json
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\bin\Debug\net8.0-windows\çekiliş.runtimeconfig.json
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\bin\Debug\net8.0-windows\çekiliş.dll
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\bin\Debug\net8.0-windows\çekiliş.pdb
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.Form1.resources
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.csproj.GenerateResource.cache
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.AssemblyInfoInputs.cache
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.AssemblyInfo.cs
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.csproj.CoreCompileInputs.cache
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.dll
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\refint\çekiliş.dll
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.pdb
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\çekiliş.genruntimeconfig.cache
+C:\Users\Asus TUF\source\repos\çekiliş\çekiliş\obj\Debug\net8.0-windows\ref\çekiliş.dll
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\bin\Debug\net8.0-windows\çekiliş.exe
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\bin\Debug\net8.0-windows\çekiliş.deps.json
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\bin\Debug\net8.0-windows\çekiliş.runtimeconfig.json
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\bin\Debug\net8.0-windows\çekiliş.dll
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\bin\Debug\net8.0-windows\çekiliş.pdb
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.Form1.resources
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.csproj.GenerateResource.cache
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.AssemblyInfoInputs.cache
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.AssemblyInfo.cs
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.csproj.CoreCompileInputs.cache
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.dll
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\refint\çekiliş.dll
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.pdb
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\çekiliş.genruntimeconfig.cache
+C:\Users\Asus TUF\Desktop\Code Klasor\çekiliş\obj\Debug\net8.0-windows\ref\çekiliş.dll
